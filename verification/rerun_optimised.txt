@@ -1,0 +1,1 @@
+control/optimised: seed 8904: rerun K=6628  published K=6628  match=True  (93s)

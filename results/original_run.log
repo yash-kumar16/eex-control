@@ -1,0 +1,86 @@
+Bessel max abs 8.538392215484691e-12
+{'n': 1, 'mu': 0, 'ps': 0.5, 'T': 20, 'trials': 15000, 'successes': 684, 'censored': 0, 'analytic': 0.04761904761903827, 'estimate': 0.0456, 'se': 0.001738801769857508, 'z': -1.1611718219056828, 'last_type_share': ''}
+{'n': 2, 'mu': 0, 'ps': 0.5, 'T': 10, 'trials': 15000, 'successes': 4955, 'censored': 0, 'analytic': 0.3272949348139699, 'estimate': 0.3303333333333333, 'se': 0.0038312135628204374, 'z': 0.793064252238304, 'last_type_share': ''}
+{'n': 1, 'mu': 0.01, 'ps': 0.5, 'T': 20, 'trials': 15000, 'successes': 888, 'censored': 0, 'analytic': 0.05738707422141364, 'estimate': 0.0592, 'se': 0.0018990137428626752, 'z': 0.9546670135485489, 'last_type_share': 1.0}
+{'n': 2, 'mu': 0.01, 'ps': 0.5, 'T': 20, 'trials': 15000, 'successes': 3663, 'censored': 0, 'analytic': 0.238209295620761, 'estimate': 0.2442, 'se': 0.0034781760267954803, 'z': 1.722369521578916, 'last_type_share': 0.8512148512148512}
+{'n': 3, 'mu': 0.01, 'ps': 0.5, 'T': 20, 'trials': 15000, 'successes': 7343, 'censored': 0, 'analytic': 0.4847831205016804, 'estimate': 0.4895333333333333, 'se': 0.00408059184088398, 'z': 1.1640989878134698, 'last_type_share': 0.7386626719324527}
+{'n': 4, 'mu': 0.01, 'ps': 0.5, 'T': 20, 'trials': 15000, 'successes': 10359, 'censored': 0, 'analytic': 0.6938889003131853, 'estimate': 0.6906, 'se': 0.0037630403871988377, 'z': -0.8740008011536418, 'last_type_share': 0.6106767062457766}
+{'n': 1, 'mu': 0.001, 'ps': 0.5, 'T': 100, 'trials': 15000, 'successes': 316, 'censored': 0, 'analytic': 0.021160695038537864, 'estimate': 0.021066666666666668, 'se': 0.001175100563753981, 'z': -0.08001729789900966, 'last_type_share': 1.0}
+{'n': 2, 'mu': 0.001, 'ps': 0.5, 'T': 100, 'trials': 15000, 'successes': 2216, 'censored': 0, 'analytic': 0.14621480529192857, 'estimate': 0.14773333333333333, 'se': 0.002884857431548071, 'z': 0.5263788861101146, 'last_type_share': 0.944043321299639}
+{'n': 3, 'mu': 0.001, 'ps': 0.5, 'T': 100, 'trials': 15000, 'successes': 5554, 'censored': 0, 'analytic': 0.3823231044550355, 'estimate': 0.3702666666666667, 'se': 0.003967805004070467, 'z': -3.038566102920987, 'last_type_share': 0.889989196975153}
+{'n': 4, 'mu': 0.001, 'ps': 0.5, 'T': 100, 'trials': 15000, 'successes': 9240, 'censored': 0, 'analytic': 0.6182072399326674, 'estimate': 0.616, 'se': 0.0039667539073949855, 'z': -0.5564348039217992, 'last_type_share': 0.8002164502164503}
+{
+  "bessel_max_abs_error": 8.538392215484691e-12,
+  "one_type_cdf_max_abs_error": 2.1574408926028354e-13,
+  "n5_baseline_median": 65674.12564674058,
+  "n2_survival_10_percent_time": 104.12829681821381,
+  "illustrative_n5_eventual": 0.6354513787436947,
+  "mc_max_abs_z": 3.038566102920987,
+  "mc_censored": 0,
+  "mc_trials": 150000,
+  "timing": [
+    {
+      "n": 2,
+      "mu": 0.001,
+      "max_abs_error": 0.2920352867633722,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 2,
+      "mu": 1e-07,
+      "max_abs_error": 0.14737225734867104,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 2,
+      "mu": 1e-11,
+      "max_abs_error": 0.019062680502540813,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 3,
+      "mu": 0.001,
+      "max_abs_error": 0.53078112737221,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 3,
+      "mu": 1e-07,
+      "max_abs_error": 0.29311173383995565,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 3,
+      "mu": 1e-11,
+      "max_abs_error": 0.023965126149264604,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 4,
+      "mu": 0.001,
+      "max_abs_error": 0.7136101629406906,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 4,
+      "mu": 1e-07,
+      "max_abs_error": 0.3060190397931238,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    },
+    {
+      "n": 4,
+      "mu": 1e-11,
+      "max_abs_error": 0.018889054463841815,
+      "scaled_time_min": 0.03,
+      "scaled_time_max": 4.0
+    }
+  ]
+}

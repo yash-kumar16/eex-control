@@ -1,0 +1,1 @@
+original row 8 (n=3, mu=0.001, T=100): rerun K=5554  published K=5554  match=True  (70s)

@@ -1,0 +1,9 @@
+
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+verification/mc_thinning
+verification/*.so
+.DS_Store

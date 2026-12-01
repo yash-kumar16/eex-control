@@ -1,0 +1,26 @@
+  bessel_max_abs_error           rerun=8.53839221548e-12  shipped=8.53839221548e-12
+  one_type_cdf_max_abs_error     rerun=2.1574408926e-13  shipped=2.1574408926e-13
+  n5_baseline_median             rerun=65674.1256467  shipped=65674.1256467
+  n2_survival_10_percent_time    rerun=104.128296818  shipped=104.128296818
+  illustrative_n5_eventual       rerun=0.635451378744  shipped=0.635451378744
+  timing n=2 mu=0.001: rerun=0.2920352868 shipped=0.2920352868
+  timing n=2 mu=1e-07: rerun=0.1473722573 shipped=0.1473722573
+  timing n=2 mu=1e-11: rerun=0.0190626805 shipped=0.0190626805
+  timing n=3 mu=0.001: rerun=0.5307811274 shipped=0.5307811274
+  timing n=3 mu=1e-07: rerun=0.2931117338 shipped=0.2931117338
+  timing n=3 mu=1e-11: rerun=0.0239651261 shipped=0.0239651261
+  timing n=4 mu=0.001: rerun=0.7136101629 shipped=0.7136101629
+  timing n=4 mu=1e-07: rerun=0.3060190398 shipped=0.3060190398
+  timing n=4 mu=1e-11: rerun=0.0188890545 shipped=0.0188890545
+  control mesh (their optimise + endpoint):
+    m= 4: rerun p=0.067330947696477 shipped=0.067330947696477  spread=6.9e-17  u=[0.2, 0.2, 0.0, 0.0]
+    m= 8: rerun p=0.067330947696482 shipped=0.067330947696482  spread=1.2e-16  u=[0.2, 0.2, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0]
+    m=16: rerun p=0.067330947696471 shipped=0.067330947696471  spread=2.8e-17  u=...
+    m=32: rerun p=0.067330947696525 shipped=0.067330947696525  spread=5.6e-17  u=...
+    policy none       rerun p=0.345601761267776 shipped=0.345601761267776
+    policy constant   rerun p=0.147451713766012 shipped=0.147451713766012
+    policy early      rerun p=0.067330947696471 shipped=0.067330947696471
+    policy late       rerun p=0.294549475495446 shipped=0.294549475495446
+    policy optimised  rerun p=0.067330947696471 shipped=0.067330947696471
+  (11s)
+exit 0

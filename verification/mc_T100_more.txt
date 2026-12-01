@@ -1,0 +1,2 @@
+extra run: 2290721/6000000 = 0.381787  z=-2.70  capped=0
+all 8M independent paths: 3053841/8000000 = 0.381730  ODE=0.382323  z=-3.45  two-sided p=0.001

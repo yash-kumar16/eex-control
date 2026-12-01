@@ -1,0 +1,43 @@
+== solver validation against exact one-type Riccati solutions ==
+  n=1 constant u=0.0: RK4=0.015582659244872 exact=0.015582659244872 diff=-1.73e-17
+  n=1 constant u=0.1: RK4=0.004649773100702 exact=0.004649773100702 diff=-5.20e-18
+  n=1 constant u=0.2: RK4=0.002450947251810 exact=0.002450947251810 diff=-2.60e-18
+  n=1 random piecewise control #0: diff=1.47e-17
+  n=1 random piecewise control #1: diff=7.81e-18
+  n=1 random piecewise control #2: diff=9.11e-18
+  n=1 early  vs exact: 4.34e-19  late vs exact: 0.00e+00
+
+== reported policy probabilities (n=3) ==
+  none       reported=0.345601761267776  mine(longdouble,h=.0025)=0.345601761267857  diff=-8.14e-14  RK4 step-halving err est=3.0e-17
+  constant   reported=0.147451713766012  mine(longdouble,h=.0025)=0.147451713766161  diff=-1.49e-13  RK4 step-halving err est=5.6e-18
+  early      reported=0.067330947696471  mine(longdouble,h=.0025)=0.067330947696527  diff=-5.54e-14  RK4 step-halving err est=2.6e-17
+  late       reported=0.294549475495446  mine(longdouble,h=.0025)=0.294549475495459  diff=-1.27e-14  RK4 step-halving err est=4.0e-16
+  optimised  reported=0.067330947696471  mine(longdouble,h=.0025)=0.067330947696527  diff=-5.54e-14  RK4 step-halving err est=2.6e-17
+  analytic bang-bang u*=U on [0,20]  J*=0.067330947696527
+  mesh m= 4 reported p=0.067330947696477 diff to J*=-4.9e-14 budget=4.000000000000005 spread=1.1e-16
+  mesh m= 8 reported p=0.067330947696482 diff to J*=-4.5e-14 budget=4.0 spread=2.8e-17
+  mesh m=16 reported p=0.067330947696471 diff to J*=-5.5e-14 budget=4.0 spread=2.8e-17
+  mesh m=32 reported p=0.067330947696525 diff to J*=-2.0e-15 budget=4.0 spread=4.2e-17
+  max-min over meshes = 5.339e-14  (README claims < 6e-14)
+  note: B/U = 20.0 is a node of every mesh (4,8,16,32 segments): mesh agreement is exact by construction
+
+== budgets ==
+  none       effort = 0  max u=0.0  min u=0.0
+  constant   effort = 4  max u=0.1  min u=0.1
+  early      effort = 4  max u=0.2  min u=0.0
+  late       effort = 4  max u=0.2  min u=0.0
+  optimised  effort = 4  max u=0.2  min u=0.0
+
+== relative reduction optimised vs constant = 54.3370% (README: 54.34%)
+   vs no control: 80.52%, late vs constant: +99.76%
+
+== Monte Carlo z-scores recomputed from reported counts ==
+  none       K= 34566/100000  z=+0.0387 (reported +0.0387)
+  constant   K= 14615/100000  z=-1.1610 (reported -1.1610)
+  early      K=  6581/100000  z=-1.9193 (reported -1.9193)
+  late       K= 29447/100000  z=-0.0551 (reported -0.0551)
+  optimised  K=  6628/100000  z=-1.3262 (reported -1.3262)
+  pooled early+optimised (same schedule, independent seeds): 13209/200000 = 0.06605, z=-2.295, two-sided p=0.022
+  sum z^2 over 5 policies = 6.795 on 5 df
+
+== stationary x(inf) = [0.38492907 0.14809961 0.02163371],  J(none,T=40)=0.345602 < x1(inf) ok: True

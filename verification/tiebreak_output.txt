@@ -1,0 +1,2 @@
+tie-breaker thinning n=3 T=100: 6115857/16000000 = 0.382241  ODE=0.382323  z=-0.68  p2=0.499  capped=0
+all 32M thinning paths: 0.382065  z=-3.01;  excluding the first 2M trigger run: 0.382098 z=-2.53

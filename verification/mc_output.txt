@@ -1,0 +1,16 @@
+== simulator validation on cases with independent answers ==
+  n=1 mu=.05 T=10 (exact Riccati)    ODE=0.052782  MC=0.052913 (105826/2000000)  SE=1.6e-04  z=+0.83  95% CI=[0.05260,0.05322]  capped=0
+  n=3 mu=.02 T=15 (own RK4 ODE)      ODE=0.236538  MC=0.236607 (473215/2000000)  SE=3.0e-04  z=+0.23  95% CI=[0.23602,0.23720]  capped=0
+
+== project parameters (n=3, mu=0.001, ps=0.5, T=40) ==
+  none                               ODE=0.345602  MC=0.345373 (690747/2000000)  SE=3.4e-04  z=-0.68  95% CI=[0.34471,0.34603]  capped=0
+      outcomes: extinct 0.5756, alive at T 0.0790, mean events/path 1383
+  constant                           ODE=0.147452  MC=0.147363 (294725/2000000)  SE=2.5e-04  z=-0.36  95% CI=[0.14687,0.14785]  capped=0
+      outcomes: extinct 0.8141, alive at T 0.0385, mean events/path 620
+  early                              ODE=0.067331  MC=0.067478 (539826/8000000)  SE=8.9e-05  z=+1.66  95% CI=[0.06730,0.06765]  capped=0
+      outcomes: extinct 0.9051, alive at T 0.0275, mean events/path 296
+  late                               ODE=0.294549  MC=0.294678 (589356/2000000)  SE=3.2e-04  z=+0.40  95% CI=[0.29405,0.29531]  capped=0
+      outcomes: extinct 0.6777, alive at T 0.0276, mean events/path 1295
+
+(193s)
+exit 0

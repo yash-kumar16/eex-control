@@ -1,0 +1,22 @@
+n=2 time to 10% survival: mine 104.1282968182  reported 104.1282968182
+   via DOP853 ODE event: 104.1282968182
+n=5 median survival time (LSODA): 65674.125669   reported 65674.125647
+n=5 median survival time (DOP853): 65674.125648   reported 65674.125647
+n=2 ODE(LSODA) vs Bessel: max abs diff 2.35e-12 on 354 of 401 points (project reports 8.54e-12 using scaled Bessel)
+one-type CDF, LSODA vs exact Riccati: max abs 4.39e-14 (project reports 2.16e-13)
+illustrative n=5 eventual x1(mu=1e-6): mine 0.635451378743695 reported 0.635451378743695
+
+monte_carlo.csv rows: analytic value recomputed with own RK4, z recomputed from counts
+  n=1 mu=0.0    T=20    p_mine=0.047619047619 p_rep=0.047619047619 diff=+9.3e-15  z_mine=-1.161 z_rep=-1.161
+  n=2 mu=0.0    T=10    p_mine=0.327294934814 p_rep=0.327294934814 diff=+5.5e-14  z_mine=+0.793 z_rep=+0.793
+  n=1 mu=0.01   T=20    p_mine=0.057387074221 p_rep=0.057387074221 diff=+3.7e-15  z_mine=+0.955 z_rep=+0.955
+  n=2 mu=0.01   T=20    p_mine=0.238209295621 p_rep=0.238209295621 diff=+1.5e-14  z_mine=+1.722 z_rep=+1.722
+  n=3 mu=0.01   T=20    p_mine=0.484783120502 p_rep=0.484783120502 diff=+2.0e-14  z_mine=+1.164 z_rep=+1.164
+  n=4 mu=0.01   T=20    p_mine=0.693888900313 p_rep=0.693888900313 diff=+2.1e-14  z_mine=-0.874 z_rep=-0.874
+  n=1 mu=0.001  T=100   p_mine=0.021160695039 p_rep=0.021160695039 diff=+6.2e-16  z_mine=-0.080 z_rep=-0.080
+  n=2 mu=0.001  T=100   p_mine=0.146214805292 p_rep=0.146214805292 diff=+2.9e-15  z_mine=+0.526 z_rep=+0.526
+  n=3 mu=0.001  T=100   p_mine=0.382323104455 p_rep=0.382323104455 diff=+1.1e-14  z_mine=-3.039 z_rep=-3.039
+  n=4 mu=0.001  T=100   p_mine=0.618207239933 p_rep=0.618207239933 diff=+9.2e-15  z_mine=-0.556 z_rep=-0.556
+  sum z^2 = 17.80 on 10 df; P(|z|>=3.04) single test = 0.0024; P(at least one of 10) = 0.024
+replication: p_mine=0.382323104455 reported=0.382323104455; z=+0.6357 (reported +0.6357)
+   pooled original+repeat: 43884/115000=0.38160, z=-0.505

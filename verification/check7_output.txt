@@ -1,0 +1,4 @@
+beta=0.5 (b=+0.5008): J(front)=0.00158969  min J(2000 random)=0.00158991  J(back-loaded)=0.00346800  any random better than front? False
+beta=1.0 (b=+0.0015): J(front)=0.06733095  min J(2000 random)=0.06795123  J(back-loaded)=0.29454948  any random better than front? False
+beta=1.5 (b=-0.4978): J(front)=0.67435372  min J(2000 random)=0.67449363  J(back-loaded)=0.85388484  any random better than front? False
+beta=3.0 (b=-1.9955): J(front)=0.90781914  min J(2000 random)=0.90781914  J(back-loaded)=0.97726101  any random better than front? False

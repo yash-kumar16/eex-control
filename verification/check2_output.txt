@@ -1,0 +1,47 @@
+== A. switching weight w(s) for assorted controls (main parameters) ==
+  control 0: w(0)=0.0e+00  w(T)-J=-6.1e-16  min dw=3.802e-05 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=2.5e-05
+  control 1: w(0)=0.0e+00  w(T)-J=-5.6e-17  min dw=7.376e-06 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=8.9e-06
+  control 2: w(0)=0.0e+00  w(T)-J=+4.2e-16  min dw=1.073e-05 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=2.6e-04
+  control 3: w(0)=0.0e+00  w(T)-J=-6.1e-15  min dw=2.572e-06 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=9.5e-04
+  control 4: w(0)=0.0e+00  w(T)-J=+1.9e-15  min dw=7.147e-06 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=5.5e-04
+  control 5: w(0)=0.0e+00  w(T)-J=-9.6e-15  min dw=5.478e-06 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=1.9e-04
+  control 6: w(0)=0.0e+00  w(T)-J=+2.5e-16  min dw=1.070e-05 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=2.8e-04
+  control 7: w(0)=0.0e+00  w(T)-J=+4.0e-16  min dw=1.067e-05 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=2.9e-04
+  control 8: w(0)=0.0e+00  w(T)-J=-2.5e-16  min dw=7.054e-06 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=7.0e-04
+  control 9: w(0)=0.0e+00  w(T)-J=+6.8e-16  min dw=1.068e-05 (>0)  min lambda=0.00e+00  max rel |w'_num - lambda.(c+a x^2)|=2.9e-04
+
+== B. adjoint gradient vs central finite differences ==
+  max |adjoint - FD| = 2.65e-10   (gradient magnitudes 1.32e-03..2.67e-01)
+  gradient strictly increasing in calendar index (more negative early): True
+
+== C. SLSQP from random feasible starts (exact adjoint gradient) ==
+  m= 7 start 0: J(start)=0.157557 -> J(opt)=0.068048343298  J(front fill)=0.068048343298  max|u_opt-front|=3.6e-16  (1.0s, 5 it)
+  m= 7 start 1: J(start)=0.186567 -> J(opt)=0.068048343298  J(front fill)=0.068048343298  max|u_opt-front|=2.4e-16  (0.8s, 5 it)
+  m= 7 start 2: J(start)=0.193541 -> J(opt)=0.068048343298  J(front fill)=0.068048343298  max|u_opt-front|=3.3e-16  (0.5s, 3 it)
+         predicted discrete optimum (switch inside a segment): [0.2 0.2 0.2 0.1 0.  0.  0. ]
+  m=13 start 0: J(start)=0.172335 -> J(opt)=0.067530726833  J(front fill)=0.067530726833  max|u_opt-front|=2.8e-16  (0.9s, 6 it)
+  m=13 start 1: J(start)=0.182051 -> J(opt)=0.067530726833  J(front fill)=0.067530726833  max|u_opt-front|=1.4e-16  (1.2s, 10 it)
+  m=13 start 2: J(start)=0.129844 -> J(opt)=0.067530726833  J(front fill)=0.067530726833  max|u_opt-front|=7.4e-16  (1.0s, 9 it)
+         predicted discrete optimum (switch inside a segment): [0.2 0.2 0.2 0.2 0.2 0.2 0.1 0.  0.  0.  0.  0.  0. ]
+  m=40 start 0: J(start)=0.137271 -> J(opt)=0.067330947697  J(front fill)=0.067330947697  max|u_opt-front|=2.8e-16  (2.5s, 24 it)
+  m=40 start 1: J(start)=0.149909 -> J(opt)=0.067330947697  J(front fill)=0.067330947697  max|u_opt-front|=3.6e-16  (2.4s, 23 it)
+  m=40 start 2: J(start)=0.110732 -> J(opt)=0.067330947697  J(front fill)=0.067330947697  max|u_opt-front|=2.8e-16  (2.2s, 20 it)
+  continuous optimum J* = 0.067330947697; misaligned meshes cannot represent it, so their optimum is slightly higher
+
+== D. random feasible controls vs front-loaded bang-bang (main parameters) ==
+  4000 random controls: min J = 0.0677797716, J(front) = 0.0673309477, any better than front? False
+  closest competitor exceeds J* by 4.488e-04
+
+== E. random-parameter stress test of the theorem ==
+  40 random parameter sets x 300 random controls: violations J(random)<J(front): 0; smallest relative gap 0.00e+00
+  w strictly increasing in all 440 (set, control) pairs: violations 0; smallest step 4.50e-73
+   SLSQP n=2 mu=3.59e-01 ps=0.43 T= 71.4 U=1.278 B= 77.54: max|u_opt-front|/U = 1.0e+00
+   SLSQP n=2 mu=2.09e-02 ps=0.10 T=  7.4 U=0.080 B=  0.18: max|u_opt-front|/U = 7.8e-16
+   SLSQP n=3 mu=1.87e-01 ps=0.72 T= 48.2 U=0.213 B=  3.08: max|u_opt-front|/U = 8.6e-15
+   SLSQP n=1 mu=1.71e-02 ps=0.66 T= 39.2 U=0.151 B=  4.57: max|u_opt-front|/U = 1.0e-13
+   SLSQP n=5 mu=8.65e-01 ps=0.44 T= 40.8 U=2.087 B= 38.35: max|u_opt-front|/U = 7.4e-01
+   SLSQP n=1 mu=1.05e-02 ps=0.67 T= 40.6 U=0.113 B=  3.22: max|u_opt-front|/U = 2.1e-14
+   SLSQP n=6 mu=2.01e-04 ps=0.98 T= 45.9 U=1.072 B= 23.36: max|u_opt-front|/U = 7.9e-15
+   SLSQP n=6 mu=6.85e-02 ps=0.87 T=  2.9 U=0.489 B=  0.07: max|u_opt-front|/U = 1.5e-15
+  (60s)
+exit 0

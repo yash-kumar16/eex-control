@@ -1,0 +1,32 @@
+case {'n': 2, 'mu': 0.359, 'ps': 0.43, 'T': 71.4, 'U': 1.278, 'B': 77.54}
+  SLSQP success=True msg='Optimization terminated successfully'
+  J(front)=0.12710060463321587
+  J(SLSQP)=0.12710060463458275
+  J(SLSQP)-J(front)=1.367e-12
+  u_front (calendar) = [1.278 1.278 1.278 1.278 1.278 1.278 1.278 1.278 1.278 1.278 1.278 1.278
+ 1.278 1.278 1.278 1.278 1.272 0.    0.    0.   ]
+  u_SLSQP (calendar) = [1.278 1.278 1.278 1.278 0.329 1.278 1.278 0.276 0.297 1.278 1.278 1.278
+ 1.278 1.278 1.278 1.278 1.278 1.278 1.278 0.37 ]
+  gradient at front, by calendar segment: [-8.73e-02 -2.44e-04 -4.12e-07 -5.95e-10 -7.94e-13 -1.01e-15 -1.26e-18
+ -1.53e-21 -1.83e-24 -2.16e-27 -2.54e-30 -2.96e-33 -3.44e-36 -3.98e-39
+ -4.59e-42 -5.28e-45 -6.17e-48 -3.95e-50 -2.16e-51 -1.03e-52]
+  w(s) at s = T*[0.1,0.3,0.5,0.7,0.9,1.0]: [1.869e-51 8.704e-42 4.805e-30 2.362e-18 7.495e-07 1.271e-01]
+  largest |gradient| on the last 5 calendar segments = 5.28e-45 vs first segment 8.73e-02
+  longdouble: J(SLSQP)-J(front) = 1.369e-12
+
+case {'n': 5, 'mu': 0.865, 'ps': 0.44, 'T': 40.8, 'U': 2.087, 'B': 38.35}
+  SLSQP success=False msg='Positive directional derivative for linesearch'
+  J(front)=0.16128369853469565
+  J(SLSQP)=0.16128369855961694
+  J(SLSQP)-J(front)=2.492e-11
+  u_front (calendar) = [2.087 2.087 2.087 2.087 2.087 2.087 2.087 2.087 2.087 0.016 0.    0.
+ 0.    0.    0.    0.    0.    0.    0.    0.   ]
+  u_SLSQP (calendar) = [2.087 2.087 2.087 2.087 1.017 1.378 0.103 1.428 1.382 0.    1.055 0.
+ 0.65  0.518 0.055 0.297 1.251 0.28  0.    1.037]
+  gradient at front, by calendar segment: [-6.69e-02 -4.40e-04 -1.94e-06 -6.08e-09 -1.52e-11 -3.26e-14 -6.24e-17
+ -1.10e-19 -1.86e-22 -1.94e-24 -1.73e-25 -1.48e-26 -1.23e-27 -9.88e-29
+ -7.75e-30 -5.96e-31 -4.50e-32 -3.35e-33 -2.43e-34 -1.44e-35]
+  w(s) at s = T*[0.1,0.3,0.5,0.7,0.9,1.0]: [3.394e-34 1.053e-29 2.259e-25 1.931e-16 5.352e-06 1.613e-01]
+  largest |gradient| on the last 5 calendar segments = 5.96e-31 vs first segment 6.69e-02
+  longdouble: J(SLSQP)-J(front) = 2.492e-11
+
